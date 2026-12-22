@@ -11,7 +11,10 @@ All notable changes to this project are documented here. The format follows
 - The README opens with the introduction video. Its picture loads from GitHub,
   and `docs/media` stays out of the published package.
 - Development only: Playwright 1.64.1, and the Strapi used for development and
-  tests is 5.58.0. No change to the plugin's code or its peer ranges.
+  tests is 5.67.0. No change to the plugin's code or its peer ranges.
+- Checked on a running Strapi 5.67.0: enrolment, sign-in with a code and with a
+  recovery code, refusals, the settings pages, and a website account's
+  enrolment, sign-in and reset.
 
 ## [0.7.0] — 2026-09-23
 
